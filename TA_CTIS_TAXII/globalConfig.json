@@ -517,9 +517,13 @@
     "meta": {
         "name": "TA_CTIS_TAXII",
         "restRoot": "TA_CTIS_TAXII",
-        "version": "1.39.0+5d6aefd",
+        "version": "1.39.0+28e1da0",
         "displayName": "CTIS TAXII App",
         "schemaVersion": "0.0.10",
+        "supportedPythonVersion": [
+            "3.9",
+            "3.13"
+        ],
         "supportedThemes": [
             "dark",
             "light"
